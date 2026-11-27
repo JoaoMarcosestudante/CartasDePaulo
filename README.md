@@ -50,6 +50,7 @@ Hebreus não entra na lista porque o texto não diz quem o escreveu.
 ```
 .
 ├── index.html   # a página completa (HTML, CSS e JavaScript juntos)
+├── LICENSE      # licença MIT
 └── README.md
 ```
 
@@ -73,6 +74,10 @@ Depois acesse `http://localhost:8000`.
 4. Clique em **Deploy**.
 
 Como o arquivo se chama `index.html`, a página abre direto na raiz do site (`https://seu-projeto.vercel.app/`). Cada novo push na branch principal publica uma nova versão automaticamente.
+
+## Licença
+
+O código deste projeto está sob a [licença MIT](LICENSE). O contorno do mapa (Natural Earth) e as fontes mantêm as licenças originais, listadas abaixo.
 
 ## Créditos
 
